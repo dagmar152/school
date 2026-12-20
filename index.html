@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#11142a">
+  <meta name="description" content="Red drie ruimtedino’s en oefen Frans in korte missies.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Astro Dino’s · Franse ruimtemissie</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./game.css">
+  <script defer src="./questions.js"></script>
+  <script defer src="./game.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <button class="brand" id="home-button" aria-label="Astro Dino’s, sterrenkaart">
+        <span class="brand-icon" aria-hidden="true">🦖</span>
+        <span>ASTRO<span class="brand-gap">DINO’S</span><small>FRANSE RUIMTEMISSIE</small></span>
+      </button>
+      <div class="top-actions">
+        <div class="top-score" aria-label="Verzamelde kristallen">
+          <span class="gem" aria-hidden="true"></span><strong id="score">0</strong><span class="score-total">/ 24</span>
+        </div>
+        <button class="icon-button" id="sound-button" type="button" aria-pressed="false" aria-label="Spelgeluid aanzetten" title="Spelgeluid aanzetten"><span aria-hidden="true">♪</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="app" class="shell"></main>
+  <noscript><p class="noscript">Zet JavaScript aan in je browser om Astro Dino’s te spelen.</p></noscript>
+  <footer class="footer"><span>ASTRO DINO’S</span><span class="footer-dot" aria-hidden="true"></span><span>Frans oefenen</span></footer>
+</body>
+</html>

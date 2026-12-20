@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Astro Dino’s · Franse ruimtemissie",
+  "short_name": "Astro Dino’s",
+  "description": "Red drie ruimtedino’s en oefen Frans in korte missies.",
+  "lang": "nl-BE",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11142a",
+  "theme_color": "#11142a",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
